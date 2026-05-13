@@ -84,7 +84,7 @@ fi
 
 # Add n=nvim alias if not already present
 if ! grep -q "alias n='nvim'" "$ZSHRC"; then
-  echo "\nalias n='nvim'" >> "$ZSHRC"
+  echo "alias n='nvim'" >> "$ZSHRC"
 fi
 
 print_done "~/.zshrc theme, plugins, and aliases updated."
